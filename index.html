@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jada's Portfolio Page</title>
+</head>
+<body>
+    <header>
+        <h1>Hi, I Am Jada. <br>A Junior Software Developer.</h1>
+    </header>
+    <nav>
+        <a href="#about me">About Me</a>
+        <a href="#skills table">My Skills</a>
+        <a href="#contact">Contact Me</a>
+    </nav>
+    <main>
+        <section id="about me">
+            <h2>About Me</h2>
+            <p>A software developer in the making, I am currently taking a class at LaunchCode in JavaScript and Java to build my knowledge in coding. My goal is to transition into a tech career where I am coding all the time. I graduated from Webster University with an Interactive Digital Media Bachelor's Degree. Since then, I have worked in the research field for 6 years.</p>
+        </section>
+        <img src="./photos/images.png" alt="curly divider"/>
+        <section id="skills table">
+            <h2>My Skills</h2>
+            <table>
+                <tr>
+                    <th>Skills</th>
+                    <th>Proficiency Level</th>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Beginner</td>
+                </tr>
+                <tr>
+                    <td>HTML/CSS</td>
+                    <td>Intermediate</td>
+                </tr>
+                <tr>
+                    <td>VS Code</td>
+                    <td>Intermediate</td>
+                </tr>
+                <tr>
+                    <td>Java</td>
+                    <td>Beginner</td>
+                </tr>
+            </table>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="/jadahundley@gmail.com" method="POST">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name"><br>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"><br>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message"></textarea><br><br>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Jada Hundley Portfolio</p>
+    </footer>
+</body>
+</html>
