@@ -1,0 +1,190 @@
+/** Page Defaults **/
+body {
+    background-color: rgb(245, 215, 245);
+    font-family:'Oswald', serif;
+    font-size: 1rem;
+    line-height: 1.55;
+    margin: 0;
+}
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid purple;
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.navigationBar ul {
+    color: rgb(93, 12, 93);
+    list-style-type: none;
+    background-color: aliceblue;
+    padding: 0.5 0;
+    margin: 0;
+    overflow: hidden;
+    text-align: center;
+}
+.navigationBar a {
+    color: purple;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    display: flex;
+    text-align: center;
+}
+.navigationBar a:hover {
+    background-color: rgb(245, 215, 245);
+}
+.navigationBar a:visited {
+    color: rgb(83, 71, 90);
+}
+.navigationBar li {
+    /*float: left;*/
+    display: inline-block;
+    margin: 0 10px;
+    /*justify-content: center;
+    gap: 20px;*/
+}
+h2 {
+    font-family: 'Lobster Two', serif;
+}
+
+/** HEADER **/
+.page-shell {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 1rem 0;
+}
+.site-header__top {
+    background-color: rgb(166, 70, 166);
+    padding: 1.5rem 0;
+}
+.portfolio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+.portfolio__pic {
+    width: 120px;
+    height: 120px;
+}
+.portfolio__title {
+    margin: 0;
+    font-size: 3.25rem;
+    line-height: 1;
+    color: aliceblue;
+    text-align: center;
+}
+.portfolio__subtitle {
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0;
+}
+
+/** MAIN **/
+.main-content {
+    padding-top: 1rem;
+    padding-bottom: 2.5rem;
+}
+.main-content section {
+    padding: 1.5rem 0;
+    border-bottom: 0.7rem dotted purple;
+}
+.intro p {
+    text-align: justify;
+    margin: 0.8 0;
+}
+#skills-table h2 {
+    text-align: center;
+}
+.skills-table-content {
+    display: flex;
+    flex-direction: column;
+    background-color: plum;
+    height: 100%;
+    border-radius: 12px;
+    padding: 0.5rem;
+}
+.skills-table-content th,
+.skills-table-content td {
+    text-align: center;
+    padding: 1rem;
+}
+table, th, td {
+    border: 1px solid rgb(245, 215, 245);
+    border-collapse: collapse;
+}
+
+/** CONTACT **/
+#contact h2 {
+    text-align: center;
+    font-weight: 600;
+    font-size: 40px;
+    margin-bottom: 5px;
+    color: rgb(93, 12, 93);
+}
+.contact-form {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    gap: 20px;
+}
+.contact-form textarea{
+    height: 140px;
+    padding-top: 15px;
+    border-radius: 20px;
+}
+.contact-inputs {
+    border: none;
+    border-radius: 12px;
+    width: 400px;
+    height: 50px;
+    padding-left: 0.25rem;
+    margin: 2px;
+}
+.contact-inputs::placeholder {
+    color: purple;
+}
+#button {
+    display: flex;
+    align-items: center;
+    padding: 15px 35px;
+    font-size: 16px;
+    gap: 10px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+/** FOOTER **/
+.site-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+    color: purple;
+    font-style: normal;
+    font-size: 0.95rem;
+    font-weight: 300;
+    text-align: center;
+    line-height: 1.45;
+    margin: 0; 
+}
+.site-footer p {
+    margin: 0;
+}
+.site-footer a {
+    color: purple;
+    text-decoration: none;
+}
+.site-footer a:hover {
+    color: red;
+}
+.site-footer a:visited {
+    color: rgb(83, 71, 90);
+}

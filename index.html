@@ -4,62 +4,91 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jada's Portfolio Page</title>
+    <link rel="stylesheet" text="text/css" href="./styles/main.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <h1>Hi, I Am Jada. <br>A Junior Software Developer.</h1>
+    <header class="site-header">
+        <div class="site-header__top">
+            <div class="portfolio page-shell">
+                <div class="portfolio__text">
+                    <h1 class="portfolio__title" style="font-family: 'Lobster Two', serif;">Hi, I Am Jada.</h1>
+                    <h2 class="portfolio__subtitle" style="font-family: 'Oswald', serif;">A Junior Software Developer.</h2>
+                </div>
+                <img 
+                    class="portfolio__pic"
+                    src="./photos/bd0b0ec8-0c99-40ed-925a-27bb7b2e5217.png" alt="head shot photo of Jada"/>
+            </div>
+        </div>
     </header>
-    <nav>
-        <a href="#about me">About Me</a>
-        <a href="#skills table">My Skills</a>
-        <a href="#contact">Contact Me</a>
-    </nav>
-    <main>
-        <section id="about me">
+    <div class="navigationBar">
+        <nav>
+            <ul>
+                <li><a href="#about-me">About Me</a></li>
+                <li><a href="#skills-table">My Skills</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+            </ul>
+        </nav>
+    </div>
+    <main class="page-shell main-content">
+        <section class="intro" id="about-me">
             <h2>About Me</h2>
             <p>A software developer in the making, I am currently taking a class at LaunchCode in JavaScript and Java to build my knowledge in coding. My goal is to transition into a tech career where I am coding all the time. I graduated from Webster University with an Interactive Digital Media Bachelor's Degree. Since then, I have worked in the research field for 6 years.</p>
         </section>
-        <img src="./photos/images.png" alt="curly divider"/>
-        <section id="skills table">
+        <section id="skills-table">
             <h2>My Skills</h2>
-            <table>
-                <tr>
-                    <th>Skills</th>
-                    <th>Proficiency Level</th>
-                </tr>
-                <tr>
-                    <td>JavaScript</td>
-                    <td>Beginner</td>
-                </tr>
-                <tr>
-                    <td>HTML/CSS</td>
-                    <td>Intermediate</td>
-                </tr>
-                <tr>
-                    <td>VS Code</td>
-                    <td>Intermediate</td>
-                </tr>
-                <tr>
-                    <td>Java</td>
-                    <td>Beginner</td>
-                </tr>
-            </table>
+            <div class="skills-table-content">
+                <table>
+                    <tr>
+                        <th>Skills</th>
+                        <th>Level of Understanding</th>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>
+                            Intermediate
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>HTML/CSS</td>
+                        <td>Intermediate</td>
+                    </tr>
+                    <tr>
+                        <td>VS Code</td>
+                        <td>Intermediate</td>
+                    </tr>
+                    <tr>
+                        <td>Java</td>
+                        <td>Beginner</td>
+                    </tr>
+                </table>
+            </div>
         </section>
         <section id="contact">
-            <h2>Contact Me</h2>
-            <form action="/jadahundley@gmail.com" method="POST">
-                <label for="name">Name:</label><br>
-                <input type="text" id="name" name="name"><br>
-                <label for="email">Email:</label><br>
-                <input type="email" id="email" name="email"><br>
-                <label for="message">Message:</label><br>
-                <textarea id="message" name="message"></textarea><br><br>
-                <button type="submit">Submit</button>
-            </form>
+            <h2>Stay In Touch</h2>
+            <div class="contact-form">
+                <form action="/submit" method="post">
+                    <label for="name">Name:</label><br>
+                    <input class="contact-inputs" type="text" id="name" name="name" placeholder="Your Name" required/><br>
+
+                    <label for="email">Email:</label><br>
+                    <input class="contact-inputs" type="email" id="email" name="email" placeholder="Your Email" required/><br>
+
+                    <label for="message">Message:</label><br>
+                    <textarea class="contact-inputs" id="message" name="message" rows="5" cols="30" placeholder="Enter Message" required></textarea><br><br>
+
+                    <input id="button" type="submit" value="Submit"/>
+                </form>
+            </div>
         </section>
     </main>
-    <footer>
-        <p>&copy; 2026 Jada Hundley Portfolio</p>
+    <footer class="site-footer">
+        <p>&copy; 2026 Jada Hundley Portfolio:</p>
+        <a href="https://github.com/jadahundley31">Github</a>
+        <a href="https://www.linkedin.com/in/jadahundley/">Linkedin</a>
     </footer>
 </body>
 </html>
+
